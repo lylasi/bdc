@@ -1,0 +1,29 @@
+{
+  "id": "qa_6a_unit4_we_like_stories",
+  "name": "6A Unit 4 - We Like Stories",
+  "category": "六年級 Q & A",
+  "description": "關於 We Like Stories 的閱讀理解問答",
+  "creator": "系統預置",
+  "questions": [
+    {
+      "qid": 1,
+      "question": "What warning does Mum give Little Red Riding Hood?",
+      "answer": "She warns her to be careful of fierce animals and not talk to strangers."
+    },
+    {
+      "qid": 2,
+      "question": "What suggestion does Wolf give to Little Red Riding Hood?",
+      "answer": "It suggests that she should pick flowers for her grandma."
+    },
+    {
+      "qid": 3,
+      "question": "How does Little Red Riding Hood feel? Why?",
+      "answer": "She feels nervous because she remembers her mum's advice."
+    },
+    {
+      "qid": 4,
+      "question": "What would you do if you were a superhero?",
+      "answer": "I would stop wars if I were a superhero."
+    }
+  ]
+}
